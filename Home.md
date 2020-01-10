@@ -14,3 +14,4 @@ The wiki can be cloned into a git repo so we can easily edit it via remote copie
 
 Another nice thing about this, no new tool, website, webpage, etc to learn/use.  The same place we keep our code is same place we store our minutes and tips, etc.. I guess we could check in a file(s) directly with our src code that contains minutes instead of using a separate wiki/repo..?  But that mixes up code commits with commits for minutes/text that don't relate to code changes.
 
+Note that you get commit history for wiki changes.. click on `revision` under the `Home` title and you can see each change made to the wiki page.
