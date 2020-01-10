@@ -12,3 +12,5 @@ All the wikis are searchable using github search box.  So seems like we could qu
 
 The wiki can be cloned into a git repo so we can easily edit it via remote copies (instead of using github UI) or export the wikis to use elsewhere or search locally.  I used something like `git clone git@github.com:BHSRobotix/DeepSpace2020.wiki.git` to clone the wiki to my laptop
 
+Another nice thing about this, no new tool, website, webpage, etc to learn/use.  The same place we keep our code is same place we store our minutes and tips, etc.. I guess we could check in a file(s) directly with our src code that contains minutes instead of using a separate wiki/repo..?
+
